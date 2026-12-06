@@ -29,3 +29,15 @@ Each project includes:
 - MATLAB
 - Simulink
 - Simscape Electrical
+
+---
+
+## Featured Project — Full-Bridge Inverter
+
+Single-phase DC-to-AC conversion using IGBTs with an RL load.
+
+![Inverter Circuit](Single-Phase-Full-Bridge-Inverter-RL/circuit.png)
+
+[View complete project](Single-Phase-Full-Bridge-Inverter-RL/)
+
+---
